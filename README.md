@@ -67,9 +67,5 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sarthakt30&theme=transparent&hide_border=true&count_private=true" />
-  <br/>
   <img src="https://nirzak-streak-stats.vercel.app/?user=sarthakt30&theme=transparent&hide_border=true" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthakt30&theme=transparent&hide_border=true&layout=compact" />
 </p>
